@@ -12,7 +12,7 @@ def read_employees(conn, env: str | None = None) -> pd.DataFrame:
     SAME code reads different data depending on where it runs.
     """
     table = get_table_fqn(env)
-    query = f"SELECT * FROM {table}"
+    query = f"select * FROM {table}"
     with conn.cursor() as cursor:
         cursor.execute(query)
         return cursor.fetchall_arrow().to_pandas()
