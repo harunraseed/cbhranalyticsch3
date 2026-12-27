@@ -49,4 +49,4 @@ def test_average_salary_by_department(sample_df):
     eng = result.loc[result["department"] == "Engineering", "avg_salary"].iloc[0]
     sales = result.loc[result["department"] == "Sales", "avg_salary"].iloc[0]
     assert eng == 100000.00
-    assert sales == 50.00
+    assert sales == 55000.00
